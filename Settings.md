@@ -93,8 +93,8 @@ _subsubsection_
 
 * __Download Chrome__:
     * `vsc-elearnjs.pdf.chrome.keepChromeAlive`
-    * If activated, the package will download a bundled Chromium version on start up
-    * This version will be used if no `vsc-elearnjs.pdf.chrome.path` is set
+    * If activated, the package will download a bundled Chromium version (if not done already)
+    * This version will be used if `vsc-elearnjs.pdf.chrome.path` is not set
     * If you really want to use your own Chrome with `vsc-elearnjs.pdf.chrome.path`
     and do not want to keep the bundled version (of 100-300MB size) you can
     deactivate this option and set up your Chrome
@@ -102,6 +102,7 @@ _subsubsection_
     * `vsc-elearnjs.pdf.chrome.keepChromeAlive`
     * The Chrome process used for PDF conversion will not terminate after every conversion if this option is checked
     * This will increase the conversion speed but also the memory usage of VSCode slightly
+    * When deactivating this option, remaining processes of chrome will immediately be stopped
 * __Custom Chrome Path__:
     * `vsc-elearnjs.pdf.chrome.path`
     * Since `markdown-elearnjs` version 1.4.0 `Puppeteer` is used for PDF conversion. Puppeteer uses a bundled Chromium internally
