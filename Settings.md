@@ -91,6 +91,13 @@ _subsubsection_
 
 ### PDF
 
+* __Download Chrome__:
+    * `vsc-elearnjs.pdf.chrome.keepChromeAlive`
+    * If activated, the package will download a bundled Chromium version on start up
+    * This version will be used if no `vsc-elearnjs.pdf.chrome.path` is set
+    * If you really want to use your own Chrome with `vsc-elearnjs.pdf.chrome.path`
+    and do not want to keep the bundled version (of 100-300MB size) you can
+    deactivate this option and set up your Chrome
 * __Keep Chrome Running__:
     * `vsc-elearnjs.pdf.chrome.keepChromeAlive`
     * The Chrome process used for PDF conversion will not terminate after every conversion if this option is checked
